@@ -1,0 +1,140 @@
+#VRML_SIM R2025a utf8
+
+EXTERNPROTO "https://raw.githubusercontent.com/cyberbotics/webots/R2025a/projects/objects/backgrounds/protos/TexturedBackground.proto"
+EXTERNPROTO "https://raw.githubusercontent.com/cyberbotics/webots/R2025a/projects/objects/backgrounds/protos/TexturedBackgroundLight.proto"
+EXTERNPROTO "https://raw.githubusercontent.com/cyberbotics/webots/R2025a/projects/objects/floors/protos/RectangleArena.proto"
+IMPORTABLE EXTERNPROTO "https://raw.githubusercontent.com/cyberbotics/webots/R2025a/projects/appearances/protos/Parquetry.proto"
+EXTERNPROTO "https://raw.githubusercontent.com/cyberbotics/webots/R2025a/projects/robots/gctronic/e-puck/protos/E-puck.proto"
+EXTERNPROTO "https://raw.githubusercontent.com/cyberbotics/webots/R2025a/projects/objects/factory/containers/protos/WoodenBox.proto"
+
+WorldInfo {
+  title "P1 UAS-Bagas Prabowo Waseso"
+}
+Viewpoint {
+  orientation 0.05111856897069955 0.995654099211831 -0.07784475980478982 1.166049033480068
+  position -1.2857355734107232 0.433378828964166 2.9784928104443633
+}
+TexturedBackground {
+}
+TexturedBackgroundLight {
+}
+RectangleArena {
+  translation -0.0370093 0.0518194 0
+  floorSize 1 2
+  floorTileSize 1 2
+  floorAppearance Parquetry {
+    type "light strip"
+  }
+}
+Solid {
+  translation 0.134581 -0.802198 -8.70415e-14
+  children [
+    Shape {
+      geometry Box {
+        size 0.25 0.25 0.002
+      }
+    }
+  ]
+}
+WoodenBox {
+  translation 0.0106235 0.300382 0.05
+  name "wooden box(3)"
+  size 0.12 0.12 0.1
+}
+WoodenBox {
+  translation 0.0960645 -0.0122686 0.05
+  name "wooden box(8)"
+  size 0.12 0.12 0.1
+}
+WoodenBox {
+  translation 0.103285 -0.339971 0.05
+  name "wooden box(10)"
+  size 0.12 0.12 0.1
+}
+WoodenBox {
+  translation -0.237088 -0.326507 0.05
+  rotation 0 0 1 4.692820414042842e-06
+  name "wooden box(5)"
+  size 0.12 0.12 0.1
+}
+WoodenBox {
+  translation -0.335945 -0.027091 0.05
+  name "wooden box(9)"
+  size 0.12 0.12 0.1
+}
+WoodenBox {
+  translation -0.199891 -0.637073 0.05
+  name "wooden box(7)"
+  size 0.12 0.12 0.1
+}
+WoodenBox {
+  translation 0.316384 -0.591003 0.05
+  name "wooden box(11)"
+  size 0.12 0.12 0.1
+}
+WoodenBox {
+  translation -0.211974 0.983139 0.05
+  name "wooden box(2)"
+  size 0.12 0.12 0.1
+}
+E-puck {
+  translation -0.377678 0.828141 -6.26828e-05
+  rotation -0.019733649907474345 0.008535952741893449 0.999768833567099 2.3123666651854538
+  controller "simulasi1_avoidance"
+  turretSlot [
+    Compass {
+    }
+    GPS {
+    }
+    DistanceSensor {
+      translation 0.03 -0.02 0.035
+      rotation 0 0 1 -0.61
+      name "ds_kanan"
+      lookupTable [
+        0 1000 0
+        0.25 0 0
+      ]
+      numberOfRays 3
+      aperture 0.35
+    }
+    DistanceSensor {
+      translation 0.03 0.02 0.035
+      rotation 0 0 1 0.61
+      name "ds_kiri"
+      lookupTable [
+        0 1000 0
+        0.25 0 0
+      ]
+      numberOfRays 3
+      aperture 0.35
+    }
+    DistanceSensor {
+      name "ds_tengah"
+      lookupTable [
+        0 1000 0
+        0.25 0 0
+      ]
+      numberOfRays 3
+      aperture 0.35
+    }
+  ]
+}
+WoodenBox {
+  translation 0.0855262 0.845219 0.05
+  size 0.12 0.12 0.1
+}
+WoodenBox {
+  translation -0.00245103 0.563132 0.05
+  name "wooden box(4)"
+  size 0.12 0.12 0.1
+}
+WoodenBox {
+  translation -0.360122 0.30876 0.05
+  name "wooden box(6)"
+  size 0.12 0.12 0.1
+}
+WoodenBox {
+  translation -0.47705 0.659576 0.05
+  name "wooden box(1)"
+  size 0.12 0.12 0.1
+}
