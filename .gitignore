@@ -1,0 +1,5 @@
+build/
+*.exe
+*.o
+*.mp4
+desktop.ini
