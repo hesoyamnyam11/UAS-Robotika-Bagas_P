@@ -1,0 +1,73 @@
+#VRML_SIM R2025a utf8
+
+EXTERNPROTO "https://raw.githubusercontent.com/cyberbotics/webots/R2025a/projects/objects/backgrounds/protos/TexturedBackground.proto"
+EXTERNPROTO "https://raw.githubusercontent.com/cyberbotics/webots/R2025a/projects/objects/backgrounds/protos/TexturedBackgroundLight.proto"
+EXTERNPROTO "https://raw.githubusercontent.com/cyberbotics/webots/R2025a/projects/objects/floors/protos/RectangleArena.proto"
+EXTERNPROTO "https://raw.githubusercontent.com/cyberbotics/webots/R2025a/projects/robots/gctronic/e-puck/protos/E-puck.proto"
+
+WorldInfo {
+  title "P2 UAS-Bagas Prabowo Waseso"
+}
+Viewpoint {
+  orientation 0.25259904934053784 -0.016140133397732077 -0.9674364146372412 3.265055476537459
+  position 1.9635663187558807 0.4615243754089549 1.0619000971486627
+}
+TexturedBackground {
+}
+TexturedBackgroundLight {
+  castShadows FALSE
+}
+RectangleArena {
+  floorSize 2.4 1.6
+  floorTileSize 2.4 1.6
+  floorAppearance PBRAppearance {
+    baseColorMap ImageTexture {
+      url [
+        "track_project2.png"
+      ]
+    }
+    roughness 1
+    metalness 0
+  }
+}
+E-puck {
+  hidden position_0_0 11.473238464045727
+  hidden position_0_1 11.459877919691474
+  hidden rotation_1 0 1 0 1.1131030092302416
+  hidden rotation_2 0 1 0 1.099742464706436
+  translation 0.22782018466643142 0.5507446262668474 -6.416770322864931e-05
+  rotation -0.00438489181178536 -0.24163604737309247 -0.9703570442541796 0.005102807671376717
+  controller "p2"
+  groundSensorsSlot [
+    DistanceSensor {
+      translation 0.015 0.012 0.005
+      rotation 0 1 0 1.57
+      name "sen_ki"
+      lookupTable [
+        0 1000 0
+        0.05 0 0
+      ]
+      type "infra-red"
+    }
+    DistanceSensor {
+      translation 0.015 0 0.005
+      rotation 0 1 0 1.57
+      name "sen_tg"
+      lookupTable [
+        0 1000 0
+        0.05 0 0
+      ]
+      type "infra-red"
+    }
+    DistanceSensor {
+      translation 0.015 -0.012 0.005
+      rotation 0 1 0 1.57
+      name "sen_ka"
+      lookupTable [
+        0 1000 0
+        0.05 0 0
+      ]
+      type "infra-red"
+    }
+  ]
+}
